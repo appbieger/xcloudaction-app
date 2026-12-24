@@ -7,7 +7,10 @@ on:
 
 jobs:
   build-and-test:
-    runs-on: macos-latest
+    # Our own Mac mini (virtual machine, same setup as wellenbieger-app ADR 0021). A pull request can come from a
+    # stranger's fork, so it never runs there. If the Mac is down, replace the expression with macos-latest.
+    runs-on: ${{ github.event_name != 'pull_request' && 'mac-mini-public' || 'macos-latest' }}
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       # Unsigned: CI needs no certificates. Archive/upload to the App Store stays a manual Xcode step.

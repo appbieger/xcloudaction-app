@@ -4,7 +4,7 @@ Goal: **low maintenance + portfolio**. Prefer deleting code and dependencies ove
 Remaining packages: swiftui-cached-async-image, MacControlCenterUI (pulls in MenuBarExtraAccess). Don't add new ones without a strong reason.
 
 - Branching: short branches off `main` named as below, release by tag `vX.Y.Z` (see README).
-- Build/test: see README. CI (`.github/workflows/macos.yml`) runs unsigned on GitHub-hosted macOS runners.
+- Build/test: see README. CI (`.github/workflows/macos.yml`) runs unsigned: `main` on our own Mac mini runner (`mac-mini-public`), pull requests on GitHub-hosted macOS runners.
 - A SwiftLint build phase runs `swiftlint --autocorrect` when SwiftLint is installed; it can touch unrelated files – check `git status` after building.
 - Networking: `XCConnectorGithub.get(_:_:token:session:)` on `URLSession`. GitHub error bodies are mapped to `GitHubError` in `processSpecialError`.
 - Tokens: `XCServerAccount.accessToken` (Keychain). The SwiftData column `token` only holds a marker or a legacy plaintext token – never read it directly.
