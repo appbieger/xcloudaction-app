@@ -1,0 +1,53 @@
+{
+  "configurations" : [
+    {
+      "id" : "DFDB7CCE-A7C1-4ED4-AC83-68CC59624C01",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "commandLineArgumentEntries" : [
+      {
+        "argument" : "-com.apple.CoreData.SQLDebug 1",
+        "enabled" : false
+      }
+    ],
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Xcloud Action.xcodeproj",
+      "identifier" : "8BDCF8B92AB332DA006BFEDC",
+      "name" : "Xcloud Action"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Xcloud Action.xcodeproj",
+        "identifier" : "8BDCF8CD2AB332DB006BFEDC",
+        "name" : "Xcloud ActionTests"
+      }
+    },
+    {
+      "enabled" : false,
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Xcloud Action.xcodeproj",
+        "identifier" : "8BDCF8D72AB332DB006BFEDC",
+        "name" : "Xcloud ActionUITests"
+      }
+    },
+    {
+      "enabled" : false,
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Xcloud Action.xcodeproj",
+        "identifier" : "8B7C67922ABD0DB0005AB928",
+        "name" : "XCScreenshot"
+      }
+    }
+  ],
+  "version" : 1
+}

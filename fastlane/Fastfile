@@ -1,0 +1,8 @@
+# The release lane comes from the shared kit (mac-app-kit STANDARDS.md, section Release).
+import_from_git(url: "https://github.com/appbieger/mac-app-kit", path: "fastlane/Fastfile", version: "~> 1.0")
+
+# The kit uses the workflow run number as build number. Builds up to 37 were uploaded by hand,
+# and the Mac App Store needs a higher build number than the last upload.
+before_all do
+  ENV["GITHUB_RUN_NUMBER"] = (ENV["GITHUB_RUN_NUMBER"].to_i + 100).to_s if ENV["GITHUB_RUN_NUMBER"]
+end

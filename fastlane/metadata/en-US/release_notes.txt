@@ -1,0 +1,3 @@
+- Try the app without a GitHub account: "Try Demo" shows sample projects
+- Fix: projects added by link could get lost
+- Small text fixes

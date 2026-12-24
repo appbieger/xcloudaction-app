@@ -1,0 +1,15 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    uses: appbieger/mac-app-kit/.github/workflows/release.yml@1dfb5c18dcca7012a576aa58f71d75cb15e14cf4 # v1.2.0
+    with:
+      project: Xcloud Action
+    secrets: inherit

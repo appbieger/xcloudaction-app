@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "AA8E6C8A-2D65-45F0-9B2D-542C3D4BB72B",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:Xcloud Action.xcodeproj",
+        "identifier" : "8BDCF8CD2AB332DB006BFEDC",
+        "name" : "Xcloud ActionTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:Xcloud Action.xcodeproj",
+        "identifier" : "8BDCF8D72AB332DB006BFEDC",
+        "name" : "Xcloud ActionUITests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:Xcloud Action.xcodeproj",
+        "identifier" : "8B7C67922ABD0DB0005AB928",
+        "name" : "XCScreenshot"
+      }
+    }
+  ],
+  "version" : 1
+}

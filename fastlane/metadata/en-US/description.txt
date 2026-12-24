@@ -1,0 +1,5 @@
+A native macOS CI/CD client for GitHub Actions
+
+With its user-friendly and intuitive interface, Xcloud Action is the ideal solution to easily monitor and optimize your automated developer workflow on GitHub Actions. Whether you're an experienced developer or just getting started in the world of GitHub Actions, Xcloud Action provides you with the overview you need to streamline and accelerate your development process.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

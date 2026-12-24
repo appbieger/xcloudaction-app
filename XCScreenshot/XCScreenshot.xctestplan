@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "08C283B9-263E-4DBB-A9D7-67034EC9B87B",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "userAttachmentLifetime" : "keepAlways"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:Xcloud Action.xcodeproj",
+        "identifier" : "8B7C67922ABD0DB0005AB928",
+        "name" : "XCScreenshot"
+      }
+    }
+  ],
+  "version" : 1
+}

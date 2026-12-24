@@ -1,0 +1,17 @@
+# Changelog
+
+## 1.2.2 – unreleased
+- Offline demo mode: "Try Demo" shows sample projects without a GitHub account (also used by App Review)
+- Fix: projects added by deep link could get lost
+- Typo fixes on the welcome screen and the Pro hint
+
+## 1.2.1 – 2026-12-06
+- Security: GitHub login via device flow, no client secret shipped in the app
+- Security: GitHub tokens stored in the Keychain (existing tokens migrate automatically); exports no longer contain tokens
+- Pro status is read from StoreKit on every launch
+- Launch at login uses the system `SMAppService`
+- Removed dependencies: OAuthSwift, Alamofire, LaunchAtLogin
+- Removed unused push notification entitlement
+
+## 1.2.0 – 2024-01-19
+- Last release before the project paused
