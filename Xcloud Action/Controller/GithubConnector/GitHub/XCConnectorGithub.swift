@@ -127,14 +127,23 @@ final class XCConnectorGithub: XCConnProt {
      //   guard token != "" else {   throw  GitHubError.missingGithHubToken  }
         guard let token = token else {   throw  GitHubError.missingGithHubToken  }
 
-        let value: [GhRepoListOfUserResponseJSONElement]? = try await get([GhRepoListOfUserResponseJSONElement].self, "https://api.github.com/user/repos", token: token, session: sessionManager)
+        // GitHub liefert höchstens 100 Repos pro Seite (ohne `per_page` nur 30), deshalb alle Seiten laden.
+        let pageSize = 100
+        var value: [GhRepoListOfUserResponseJSONElement] = []
+        var page = 1
+        while true {
+            let repos = try await get([GhRepoListOfUserResponseJSONElement].self, "https://api.github.com/user/repos?per_page=\(pageSize)&page=\(page)", token: token, session: sessionManager)
+            value += repos
+            if repos.count < pageSize { break }
+            page += 1
+        }
 
                 // "name": "appbieger.com",
                 // "full_name": "appbieger/appbieger.com",
                 // "html_url": "https://github.com/appbieger/appbieger.com",
                 // "owner": { "avatar_url": "https://avatars.githubusercontent.com/u/5268767?v=4",
 
-                let retArray = value?.map {
+                let retArray = value.map {
                     MapProjectsStruct(projectId: $0.fullName,
                                       name: $0.name,
                                       htmlUrl:URL(string: $0.htmlURL) ?? .gitHubURL(),
