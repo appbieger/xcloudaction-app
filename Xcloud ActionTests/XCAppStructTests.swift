@@ -71,6 +71,25 @@ final class XCAppStructTests: XCTestCase {
 
  
 
+    /// The toolbar link follows the sidebar: a project or one of its workflows, nothing for the overview entries.
+    @MainActor
+    func testSidebarProjectFollowsSelection() throws {
+        con.importFrom(String(data: try getData(fromJSON: demoFilename), encoding: .utf8)!)
+        let project = try XCTUnwrap(con.projects.first)
+        // The import leaves workflows out, so add one.
+        let workflow = XCWorkflow(timestamp: .now, name: "w", path: project.path + "/w", serverId: "w", projectName: project.name)
+        project.workflows.append(workflow)
+
+        con.sideBarPathSelection = project.path
+        XCTAssertEqual(con.sidebarProject?.path, project.path)
+        con.sideBarPathSelection = workflow.path
+        XCTAssertEqual(con.sidebarProject?.path, project.path)
+        con.sideBarPathAsExperience = .run
+        XCTAssertNil(con.sidebarProject)
+        con.sideBarPathSelection = nil
+        XCTAssertNil(con.sidebarProject)
+    }
+
     func testTokenLivesInKeychainNotInModel() {
         let account = XCServerAccount(path: "keychain-test-\(UUID().uuidString)")
         account.token = "gho_legacyPlaintext"           // so sehen Altdaten aus

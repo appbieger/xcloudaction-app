@@ -152,6 +152,7 @@ struct MainViewRuns: View {
         .toolbar {
             XCToolBarStatus()
             XCToolBarFailedWorkflows()
+            XCToolBarOpenProject()
             XCToolBarRefresh()
             XCToolBarAccount()
             XCToolBarInspector()

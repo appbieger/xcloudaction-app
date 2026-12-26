@@ -25,6 +25,7 @@
 		8B8B63652ABB049C00BE03C4 /* XCToolBarAddProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8B63632ABB02D000BE03C4 /* XCToolBarAddProject.swift */; };
 		8B8B63672ABB053400BE03C4 /* XCDynamicTitle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8B63662ABB053400BE03C4 /* XCDynamicTitle.swift */; };
 		8B8B63692ABB07D500BE03C4 /* XCToolBarRefresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8B63682ABB07D500BE03C4 /* XCToolBarRefresh.swift */; };
+		8BA1C0022F00A00100BE03C4 /* XCToolBarOpenProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BA1C0012F00A00100BE03C4 /* XCToolBarOpenProject.swift */; };
 		8B8B636B2ABB085400BE03C4 /* XCToolBarAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8B636A2ABB085400BE03C4 /* XCToolBarAccount.swift */; };
 		8B8B636D2ABB089900BE03C4 /* XCToolBarInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8B636C2ABB089900BE03C4 /* XCToolBarInspector.swift */; };
 		8B8B63702ABB09B400BE03C4 /* XCToolBarFailedWorkflows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8B636F2ABB09B400BE03C4 /* XCToolBarFailedWorkflows.swift */; };
@@ -152,6 +153,7 @@
 		8B8B63632ABB02D000BE03C4 /* XCToolBarAddProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCToolBarAddProject.swift; sourceTree = "<group>"; };
 		8B8B63662ABB053400BE03C4 /* XCDynamicTitle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCDynamicTitle.swift; sourceTree = "<group>"; };
 		8B8B63682ABB07D500BE03C4 /* XCToolBarRefresh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCToolBarRefresh.swift; sourceTree = "<group>"; };
+		8BA1C0012F00A00100BE03C4 /* XCToolBarOpenProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCToolBarOpenProject.swift; sourceTree = "<group>"; };
 		8B8B636A2ABB085400BE03C4 /* XCToolBarAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCToolBarAccount.swift; sourceTree = "<group>"; };
 		8B8B636C2ABB089900BE03C4 /* XCToolBarInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCToolBarInspector.swift; sourceTree = "<group>"; };
 		8B8B636F2ABB09B400BE03C4 /* XCToolBarFailedWorkflows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCToolBarFailedWorkflows.swift; sourceTree = "<group>"; };
@@ -302,6 +304,7 @@
 			children = (
 				8B8B63632ABB02D000BE03C4 /* XCToolBarAddProject.swift */,
 				8B8B63682ABB07D500BE03C4 /* XCToolBarRefresh.swift */,
+				8BA1C0012F00A00100BE03C4 /* XCToolBarOpenProject.swift */,
 				8B7C67782ABCF1B4005AB928 /* XCToolBarStore.swift */,
 				8B8B636A2ABB085400BE03C4 /* XCToolBarAccount.swift */,
 				8B8B636C2ABB089900BE03C4 /* XCToolBarInspector.swift */,
@@ -886,6 +889,7 @@
 				8BDCF9052AB334D2006BFEDC /* XCCachedAsyncImage.swift in Sources */,
 				8B9C32652AC1973F00816432 /* StoreView.swift in Sources */,
 				8B8B63692ABB07D500BE03C4 /* XCToolBarRefresh.swift in Sources */,
+				8BA1C0022F00A00100BE03C4 /* XCToolBarOpenProject.swift in Sources */,
 				8BDCF9522AB33702006BFEDC /* Project.swift in Sources */,
 				8B9C32672AC1CDE200816432 /* XCServerAccountType.swift in Sources */,
 				8B9C329E2AC37FCF00816432 /* NetworkMonitor.swift in Sources */,

@@ -62,6 +62,11 @@ class MainViewCont {
     var isStore: Bool {sideBarPathAsExperience == .store  }
     
     var selecedProject: XCProject? {projects.first {  $0.path == sideBarPathSelection } }
+    /// Project of the sidebar selection, also when one of its workflows is selected there.
+    var sidebarProject: XCProject? {
+        guard let path = sideBarPathSelection else { return nil }
+        return projects.first { $0.path == path || $0.hasChildWithPath(path) }
+    }
     var selecedWorkflow: XCWorkflow? { workflows.first {  $0.path == workflowSelection } }
     var selecedRun: XCRun? {  sortedRuns.first {  $0.path == runSelection }  }
     

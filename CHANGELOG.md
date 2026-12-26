@@ -2,6 +2,7 @@
 
 ## 1.2.2 – unreleased
 - Offline demo mode: "Try Demo" shows sample projects without a GitHub account (also used by App Review)
+- Toolbar button opens the selected project on GitHub
 - Fix: projects added by deep link could get lost
 - Fix: the project list only showed the first 30 repositories of an account
 - Typo fixes on the welcome screen and the Pro hint
