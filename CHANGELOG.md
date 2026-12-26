@@ -4,6 +4,7 @@
 - Offline demo mode: "Try Demo" shows sample projects without a GitHub account (also used by App Review)
 - Fix: projects added by deep link could get lost
 - Typo fixes on the welcome screen and the Pro hint
+- Fix: the failed workflow count in the toolbar was cut off at the right edge
 
 ## 1.2.1 – 2026-12-06
 - Security: GitHub login via device flow, no client secret shipped in the app

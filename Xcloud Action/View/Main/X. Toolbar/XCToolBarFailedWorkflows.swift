@@ -21,7 +21,8 @@ struct XCToolBarFailedWorkflows: ToolbarContent {
                         Text("\(mainViewCont.faildWorkflows.count)")
                             .font(.callout)
                     }
-                    
+                    // Keeps icon and count clear of the status field and the rounded toolbar edge (macOS 26+).
+                    .padding(.horizontal, 8)
                 }.buttonStyle(.borderless)
             }
           
